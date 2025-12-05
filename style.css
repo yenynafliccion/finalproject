@@ -1,0 +1,139 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+.header{
+    height: auto;
+    background-color: #0c1124;
+}
+img{
+    width: 15%;
+}
+.nav{
+    height: 40px;
+    text-align: end;
+    box-shadow: #ffff5b 0 5px 20px ;
+}
+
+
+.nav nav ul li{
+    font-size: 25px;
+    display: inline-flex;
+    list-style: none;
+    margin-right: 50px;
+    cursor: pointer;
+    position: relative;
+
+}
+nav ul li a {
+    
+    text-decoration: none;
+    color: #ffff5b;
+}
+.nav nav ul li a:after{
+    content: " ";
+    width: 0;
+    height: 3px;
+    color:#ffff5b;
+    position: absolute;
+    left: 0;
+    background: #ffff5b;
+    bottom:-10px;
+    transition: 0.5s;
+}
+.nav nav ul li a:hover::after{
+    width: 100%;
+
+}
+.front{
+    padding: 10px;
+    display: flex;
+    background-color: #ffff5b;
+}
+.left h3{
+    margin-top: 50px;
+    margin-left:150px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: #0c1124;
+    font-weight: lighter;
+    font-size: 25px;
+
+}
+.left h1{
+    margin-top: 50px;
+    font-size: 110px;
+    color: #0c1124;
+    margin-left:50px;
+}
+.right img{
+    width: 500px;
+    margin-left: 170px;
+    border-radius: 50%;
+    border: #0c1124 10px solid;
+    box-shadow:  0 2px 10px rgba(0, 0, 0, 16), 0 3px 6px rgba(0, 0, 0, 0.1);
+
+}
+.button a button{
+    margin-left: 300px;
+    margin-top: 50px;
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    text-decoration: none;
+    color: #ffff5b;
+    background-color: #0c1124;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    
+}
+.button a button:before{
+    transition: 0.5s all ease;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    right: 50%;
+    bottom: 0;
+    opacity: 0;
+    content: ' ';
+    background-color: #ffff5b;
+
+
+}
+.button a button:hover,.button a button:focus{
+    background-color: midnightblue;
+    transform: scale(0.95);
+
+}
+.button a button:active{
+    transform: scale(0.9);
+}
+.about{
+    display: flex;
+    background-color: #0c1124;
+    color: #ffff5b;
+    padding-bottom: 40px;
+}
+.about .label1{
+    margin-top: 50px;
+    font-size: 50px;
+    margin-left: 50px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.about .label2{
+    margin-top: 50px;
+    margin-left: 85px;
+    font-size: 25px;
+}
+.footer{
+    text-align: center;
+    background-color: #0c1124;
+    
+}
+.footer img{
+    width: 15%;
+
+
+}
+
